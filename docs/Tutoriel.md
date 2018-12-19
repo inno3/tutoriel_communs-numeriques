@@ -1,4 +1,6 @@
-# Préambule
+# Tutoriel Communs numériques
+
+## Préambule
 
 [introduction / World of commons / Age de la mutlitude]
 
@@ -10,24 +12,24 @@ Ce tutoriel s’adresse à toutes celles et tous ceux qui souhaitent développer
 
 Il a pour objectif de répondre aux principales questions qui entourent l’émergence et la pérennisation de ces communs numériques, au travers de 6 grandes thématiques reprenant les grandes étapes du déploiement d’un projet de commun numérique, et en apportant des ressources utiles pour accompagner les porteurs de projets à chacune de ces étapes. 
 
-# 1 - Comprendre
+## 1 - Comprendre
 
-## 1.1. Quand parle-t-on de communs numériques ?
+### 1.1. Quand parle-t-on de communs numériques ?
 
-### 1.1.1. Comment se caractérise un commun numérique ? 
+#### 1.1.1. Comment se caractérise un commun numérique ? 
 
 Un commun désigne une ressource produite et/ou entretenue collectivement par une communauté d’acteurs hétérogènes, et gouvernée par des règles qui lui assurent son caractère collectif et partagé.
 [Lien wikipédia?](https://fr.wikipedia.org/wiki/Biens\_communs\_num%C3%A9riques)
 
 Il est dit numérique lorsque la ressource est dématérialisée : logiciel, base de données, contenu numérique (texte, image, vidéo et/ou son), etc.
 
-### 1.1.2. Quelles sont les caractéristiques propres aux communs numériques ?
+#### 1.1.2. Quelles sont les caractéristiques propres aux communs numériques ?
 
 Les communs numériques ont des caractéristiques nouvelles : l’usage de la ressource par les uns ne limite pas les possibilités d’usage par les autres (la ressource est non rivale) et il n’est pas nécessaire d’en réserver le droit d’usage à une communauté restreinte afin de préserver la ressource (la ressource est non-exclusive). 
 
 Ainsi, les communs numériques gagnent à être partagés, car ce partage augmente directement la valeur d'usage de la ressource et permet par ailleurs d’étendre la communauté qui la préservera. Le numérique est donc à l’origine du développement de communs d’un nouveau genre par différenciation avec les communs naturels ou matériels, ouverts et partagés, accroissant d’autant plus leur potentiel. 
 
-## 1.2. Où trouve-t-on des communs numériques ? Dans quels secteurs ?
+### 1.2. Où trouve-t-on des communs numériques ? Dans quels secteurs ?
 
 Les exemples de communs numériques les plus évidents, car utilisés au quotidien, sont probablement le système d’exploitation Linux, le navigateur web Firefox ou l’encyclopédie en ligne Wikipédia. 
 
@@ -37,7 +39,7 @@ La numérisation croissante des différents secteurs industriels favorise les lo
 
 Ex: [Projet Apollo Auto](Apollo.auto) ; [Linux Foundation Energy](https://www.lfenergy.org/) ; [Federation OpenSpaceMakers](https://www.federation-openspacemakers.com/fr/)
 
-## 1.3. Pourquoi choisir le modèle des communs numériques pour une ressource ?
+### 1.3. Pourquoi choisir le modèle des communs numériques pour une ressource ?
 
 La mutualisation est généralement le bénéfice premier induit par la mise en commun d’une ressource : mutualisation en termes de temps de conception, en termes de maintenance, en termes de ressources, etc. Plus encore, produire un commun numérique permet d’ériger une ressource comme référence dans un domaine. La valeur étant liée à l’usage qui en est fait – l’utilisation par les uns renforçant la valeur pour les autres –, son adoption généralisée est une motivation suffisante en tant que telle.
 
@@ -47,7 +49,7 @@ Plus spécifiquement, pour un acteur public, le recours au modèle des communs p
 
 [lien Loi pour une République Numérique]
 
-## 1.4. À quoi engage le développement d'un commun numérique ?
+### 1.4. À quoi engage le développement d'un commun numérique ?
 
 Les bénéfices qui précèdent doivent néanmoins être relativisés au regard des efforts qui accompagnent nécessairement une telle démarche. Plus que la simple production ou ouverture d’une ressource, le développement d’un projet de commun numérique impose le maintien d’une vigilance forte à l’égard de la ressource, mais aussi au bénéfice de la communauté et de ses règles de gouvernance.
 
@@ -57,9 +59,9 @@ De la même façon, il est nécessaire de définir et de faire respecter un cadr
 
 Engager le développement d’un commun, nécessite donc un engagement sur la durée, qui ne se résorbera que lorsqu’une communauté suffisante aura rejoint le projet.
 
-# 2. Identifier 
+## 2. Identifier 
 
-## 2.1. Où trouver des communs numériques susceptibles de répondre à des besoins spécifiques ?
+### 2.1. Où trouver des communs numériques susceptibles de répondre à des besoins spécifiques ?
 
 La première étape, pour qui souhaite initier un projet de commun numérique, consiste à rechercher s’il n’existe pas une ressource susceptible de répondre complètement ou partiellement à ses besoins. En effet, il sera plus aisé de contribuer à un commun numérique afin de l’adapter à ses besoins, renforçant ainsi l’effort collectif, plutôt que de créer une nouvelle ressource susceptible de diviser les efforts d’une communauté.
 
@@ -72,7 +74,7 @@ En l’absence d’un telle initiative pour le secteur dans lequel s’inscrit v
 **Exemples de communs numériques**
 [à compléter](https://mypads.framapad.org/mypads/?/mypads/group/atelier-tuto-commun-bpudv7pb/pad/view/exemples-de-communs-numeriques-19m6b7ws)
 
-## 2.2. Comment évaluer l'opportunité de contribuer à un commun numérique ?
+### 2.2. Comment évaluer l'opportunité de contribuer à un commun numérique ?
 
 Que vous souhaitiez renforcer le développement d’un commun numérique et/ou l’adapter à vos besoins particuliers, la question de la contribution – qui peut prendre plusieurs formes et dimensions – se posera nécessairement. L’intérêt d’une telle ressource étant d’accepter et de cadrer de telles contributions, il est fort utile qu’un document présente les règles associées à chaque type de contributions potentielles. À noter que tout le monde peut contribuer sans nécessairement avoir des compétences techniques poussées !
 
@@ -86,7 +88,7 @@ Ces précautions d’usage mises en œuvre – autant pour le contributeur que l
 ***Ressources***
    * ***Grille d’opportunité pour la contribution : référentiel coconstruit listant un certain nombre de facteurs susceptible de justifier et rationaliser la contribution à un commun numérique.***
    
-## 2.3. Comment évaluer l'opportunité d'amorcer un commun numérique ?
+### 2.3. Comment évaluer l'opportunité d'amorcer un commun numérique ?
 
 Dans le cas où il n’existerait pas de commun numérique adapté à des besoins pourtant collectivement partagés (c’est encore malheureusement souvent le cas), il est toujours possible de partager une ressource existante et/ou d’initier une démarche de conception d’un commun.
 
@@ -103,11 +105,11 @@ Par ailleurs, une autre solution peut consister, non pas à développer votre re
 ***Ressources***
    * ***Grille d’opportunité pour la conception d’un commun : référentiel coconstruit listant un certain nombre de facteurs susceptibles de justifier et rationaliser une démarche de conception de commun numérique***.
  
-# 3. Produire 
+## 3. Produire 
 
 Dans une démarche collaborative de production de communs numériques, il est nécessaire d’identifier précisément et d’isoler chaque besoin susceptible d’être couvert par un contributeur, afin de permettre dans un second temps à toute personne de proposer une contribution la plus utile au projet.
 
-## 3.1. Qui peut répondre aux besoins de développement du commun et de quelle manière ? 
+### 3.1. Qui peut répondre aux besoins de développement du commun et de quelle manière ? 
 
 En matière de commun numérique, de multiples besoins fréquents s’ajoutent à des besoins plus spécifiques à certains projets. Ils peuvent être différenciés ainsi :
 
@@ -118,7 +120,7 @@ Il est important de comprendre que ces différents besoins peuvent être couvert
 **Ressource**
    * ***Liste des besoins fréquents d’un commun : référentiel coconstruit listant un certain nombre de besoins fréquents formalisés au sein de projets de commun numérique.***
  
-## 3.2. Quel cadre mettre en place pour faciliter la contribution à la ressource ? 
+### 3.2. Quel cadre mettre en place pour faciliter la contribution à la ressource ? 
 
 Une fois les besoins définis et les communautés identifiés (cf. questions 3.1), un cadre doit être formalisé afin d’inciter, d’accueillir et de faciliter les contributions de ces communautés. Ce n’est qu’à cette condition que seront « transformées » les volontés de contributions en contributions réelles, chaque obstacle à la contribution subsistant rendant moins certaine la contribution et plus difficile son intégration dans le commun numérique.
 
@@ -136,13 +138,13 @@ Ce cadre est constitutif de l’environnement ouvert et inclusif au sein duquel 
 
    * ***Tableau des outils et processus contributifs : référentiel coconstruit listant les outils et processus susceptibles d’être mis en place afin de susciter et accueillir les contributions de différentes familles de contributeurs, en fonction des bénéfices attendus de ces contributions.***
  
-# 4. Maintenir / Pérenniser 
+## 4. Maintenir / Pérenniser 
 
 Le commun tire sa force de la pérennité du modèle sur lequel il repose. Ainsi, aussi longtemps qu’il est utile à ses utilisateurs, il doit pouvoir continuer à évoluer et s’adapter à leurs attentes. 
 
 Ce statut n’est néanmoins pas automatique, nécessitant notamment la formalisation d’un certain nombre de règles et la mise en place d’une gouvernance partagée. Il convient aussi d’anticiper les divers risques afin d’assurer un modèle pérenne techniquement, juridiquement et économiquement.
 
-## 4.1. Faut-il formaliser des règles pour pérenniser le commun numérique ?
+### 4.1. Faut-il formaliser des règles pour pérenniser le commun numérique ?
 
 En bref, OUI. La mise en place de ce cadre est essentielle afin d’assurer la confiance entre les contributeurs et ainsi pérenniser le développement du projet. En effet, tout risque d’« appropriation » (d’ « enclosure ») non souhaité sera très mal vécu par les membres de la communauté et doit être exclu.
 
@@ -156,7 +158,7 @@ Chaque cadre de collaboration est unique, il s’adapte aux enjeux et problémat
    * ***Piliers \& lignes directrices pour favoriser la pérennité d’un commun : exemples d'éléments clé ayant vocation à donner confiance  l’ensemble des parties prenantes en leur fournissant un environnement sécurisant et propice à la création. ***
    * ***Méthodologie pour définir le cadre de collaboration d’un projet : méthodologie pour la conduite d’un exercice collectif dit « du speedboat », qui a pour objectif de lister les leviers, freins et obstacles rencontrés par le projet ou qui peuvent se présenter à lui. Cet exercice permet également d’identifier les éléments structurants les plus adaptés pour tirer profit des leviers et anticiper les freins et obstacles potentiels. ***
 
-## 4.2. Quelle gouvernance prévoir pour encadrer les relations entre les acteurs ?
+### 4.2. Quelle gouvernance prévoir pour encadrer les relations entre les acteurs ?
 
 Les relations des contributeurs à un projet de commun numérique sont nombreuses et diverses, allant de la simple coordination de contributions à des prises de décisions sur l’avenir de la ressource. 
 
@@ -173,7 +175,7 @@ Par ailleurs, si la mise en place d’une gouvernance est essentielle, il n’ex
 
    * ***Exemples de structurations juridiques constituées autour de communs numériques : tableau synthétique basé sur les projets détaillés en atelier permettant de présenter les différentes structurations juridiques formalisées.***
    * ***Exemples de gouvernance : exemples des chartes rédigées par d’autres projets, notamment Federation et La Fabrique des mobilités.***
-## 4.3. À quels enjeux juridiques la communauté doit-elle répondre ?
+### 4.3. À quels enjeux juridiques la communauté doit-elle répondre ?
 
 Le droit se manifestant à chaque collaboration, tout projet de commun numérique devra donc s’organiser pour appréhender et utiliser les instruments juridiques afin de renforcer le développement du projet, favoriser la confiance vis-à-vis des acteurs extérieurs du projet et accélérer l’innovation portée par le projet.
 
@@ -187,7 +189,7 @@ Ces enjeux juridiques sont importants à traiter, au risque sinon d’en faire p
 ***Ressources***
    * ***[Veni, Vidi, Libri : le projet de l’association Veni Vedi Libri](vvlibri.org/fr) répondra aux principales questions rencontrées par des communs numériques.***
 
-## 4.4. Pourquoi choisir une licence libre pour diffuser le commun numérique ? 
+### 4.4. Pourquoi choisir une licence libre pour diffuser le commun numérique ? 
 
 Juridiquement, les licences libres sont des contrats par lesquels les titulaires de droits de propriété intellectuelle concèdent gratuitement et de manière non exclusive l’ensemble de leurs droits d’exploitation, pour le monde entier et toute la durée de leurs droits. En pratique, ces contrats organisent un partage des droits qui permet à toute personne d’exploiter la ressource dans la même mesure que l’auteur original.
 
@@ -201,7 +203,7 @@ Les licences libres ont enfin l’avantage particulièrement fort d’être stan
    * ***[Veni, Vidi, Libri : le projet de l’association Veni Vedi Libri](vvlibri.org/fr) répondra aux principales questions rencontrées par des communs numériques.***
    * ***[La « politique » Framabook et les licences libres (par C. Masutti et B. Jean)](https://framablog.org/2013/10/16/framabook-et-licences-libres/) : document détaillant l’articulation du régime des licences, en matière de gestion de la propriété intellectuelle, et des différents usages susceptibles d’être sanctionnés sur la base d’un autre fondement.***
 
-## 4.5. Faut-il associer un modèle économique au commun numérique ?
+### 4.5. Faut-il associer un modèle économique au commun numérique ?
  
 Contrairement à un projet d’entreprise, la conception d’un commun numérique n’a pas pour objectif de créer une économie de rente. Néanmoins, une autonomie financière peut être recherchée afin d’assurer les conditions de la pérennité du projet dans le temps. Complémentaire ou alternatif au financement traditionnellement basé sur la contribution bénévole et le don, ce modèle présente certains avantages et notamment celui de s’appuyer sur la force de l’économie – c’est à dire sur l’intérêt économique que les membres du commun ont à maintenir ce commun.
 
@@ -214,9 +216,9 @@ Ce modèle économique peut se traduire de plusieurs manières :
    * Activité économique mixte : en articulant les deux modèles précédents. Il est ainsi possible de prévoir des mécanismes par lesquels les contributeurs sont incités à contribuer au commun numérique en raison de leur propre modèle économique tout en prévoyant que l’organisation qui gère le commun se voit conférer un monopole sur l’exercice de certains services nécessaire pour pérenniser le commun (par exemple une vente de certification, la délivrance de label ou d’autorisation au travers d’un usage de la marque, etc.).
 Là encore, les modèles sont divers et variés et beaucoup restent à construire.
 
-# 5. Financer 
+## 5. Financer 
 
-## 5.1. Quand est-il pertinent de financer le développement d'un commun \& que faut-il financer ?
+### 5.1. Quand est-il pertinent de financer le développement d'un commun \& que faut-il financer ?
 
 Que la pérennité du commun repose sur la définition d’un modèle économique (cf supra question 4.5) ou non, il y aura toujours un certain nombre de financements à assurer : directement par l’organisation conçue pour soutenir le commun, ou indirectement, grâce aux contributeurs du commun numérique.
 
@@ -228,7 +230,7 @@ De tels financements doivent enfin être strictement limités aux besoins réels
 ***Ressources***
    * ***Tableau des outils et processus contributifs : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants.***
 
-## 5.2. Comment gérer les financements externes soutenant la production du commun ?
+### 5.2. Comment gérer les financements externes soutenant la production du commun ?
 
 Dès lors que ces flux financiers existent, soit au bénéfice du commun numérique soit en provenance de ce dernier, la question des conditions et modalités de financement doit être soulevée. La réponse dépendra alors à la fois de la manière dont le commun numérique est structuré (et plus spécifiquement de l’existence d’une personnalité juridique), du type de besoin à financer et de la personnalité juridique de celui qui souhaite financer le développement du commun.
 
@@ -244,15 +246,15 @@ Il n’existe en revanche pas d’ « initiatives autonomes généralistes » sp
 
 Toutefois, l’émergence croissante de fonds de dotation pourra à terme permettre un cofinancement de multiples projets de communs numériques d’ « intérêt général » – à l’instar du fonds de dotation Open Law destiné à financer beaucoup plus de projets que ceux spécifiquement portés par l’organisation. 
 
-# 6. Disséminer 
+## 6. Disséminer 
 
-## 6.1. Pourquoi disséminer un commun numérique au-delà de sa communauté initiale ?
+### 6.1. Pourquoi disséminer un commun numérique au-delà de sa communauté initiale ?
 
 La pérennité du commun repose notamment sur la communauté qui le compose. Dans le domaine numérique, un tel objectif passe en premier lieu par l’augmentation du nombre d’utilisateurs. En effet, la démultiplication des utilisateurs ne réduit par la valeur ni même l’usage du commun numérique (cf supra 1.1) et favorise au contraire l’accroissement du nombre de contributeurs finaux.
 
 La dissémination doit aussi viser, au-delà du nombre, à enrichir la communauté des utilisateurs de personnes aux profils différents. Cette diversité est permet d’éviter l’entre-soi, de renforcer le caractère générique du commun numérique et, ce faisant, d’ouvrir les champs d’application potentiels.
 
-## 6.2. Comment organiser la démarche de dissémination d’un commun numérique ?
+### 6.2. Comment organiser la démarche de dissémination d’un commun numérique ?
 
 Afin de toucher le plus large public possible, la dissémination reposera notamment sur une communication adaptée à différents profils. Elle devra être passive (rendre accessible l’information à ceux qui la recherchent) et active (toucher de nouvelles personnes par des démarches spécifiques).
 
