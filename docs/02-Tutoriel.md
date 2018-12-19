@@ -39,7 +39,8 @@ De plus en plus de bases de données collaboratives émergent aussi comme commun
 
 La numérisation croissante des différents secteurs industriels favorise les logiques de mutualisation et collaboration qui se formalisent par une multiplication de communs numériques « sectoriels » (énergie, banque, mobilité, santé, etc.). 
 
-Ex: [Projet Apollo Auto](Apollo.auto) ; [Linux Foundation Energy](https://www.lfenergy.org/) ; [Federation OpenSpaceMakers](https://www.federation-openspacemakers.com/fr/)
+Ex:
+| [Projet Apollo Auto](Apollo.auto) ; [Linux Foundation Energy](https://www.lfenergy.org/) ; [Federation OpenSpaceMakers](https://www.federation-openspacemakers.com/fr/) |
 
 ### 1.3. Pourquoi choisir le modèle des communs numériques pour une ressource ?
 
