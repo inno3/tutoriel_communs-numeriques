@@ -1,6 +1,6 @@
 # Accueil
 
-Bienvenue sur le site du projet « Tutoriel aux communs numériques ». Il s'agit d'une initiative impulsée par la [mission Société Numérique](https://societenumerique.gouv.fr/) (de l'Agence du numérique) et la [MedNum](https://lamednum.coop/) et coordonné par [Inno³](https://inno3.fr).
+Bienvenue sur le site du projet « Tutoriel aux communs numériques ». Il s'agit d'une initiative impulsée par la [mission Société Numérique](https://societenumerique.gouv.fr/) (de l'Agence du numérique) et la [MedNum](https://lamednum.coop/) et coordonnée par [Inno³](https://inno3.fr).
 
 ## Un commun numérique ?
 
@@ -14,7 +14,7 @@ Pour répondre à un besoin croissant d’acteurs, publics mais également priv�
 
 Il s’agit donc d’apporter des pistes réponses concrètes à leurs interrogations, de lever peu à peu les barrières culturelles, techniques, organisationnelles, économiques souvent associées aux démarches d’ouverture et de mutualisation. 
 
-Ce travail prend la forme d'un tutoriel *générique*, instanciable (et instancié, par exemple par la [Mission Société Numérique](https://societenumerique.github.io/tutoriel)) pour des besoins spécifiques, auxquelles sont associées différents référentiels nécessaires à ce travail d'harmonisation et de vulgarisation.
+Ce travail prend la forme d'un tutoriel *générique*, instanciable (et instancié, par exemple par la [Mission Société Numérique](https://societenumerique.github.io/tutoriel)) pour des besoins spécifiques, auquel sont associés différents référentiels nécessaires à ce travail d'harmonisation et de vulgarisation.
 
 ## Un tutoriel pour qui ?
 
@@ -24,7 +24,7 @@ Ce tutoriel s’adresse à toutes celles et tous ceux qui souhaitent développer
 
 ### Numérique en Commun[s]
 
-Cette démarche a été initiée à l’occasion de [Numérique en Communs](http://numerique-en-commun.fr/) à Nantes en septembre dernier, dans le cadre du Parcours « Communs Numériques » composé de 5 ateliers répartis sur les 2 jours de l’événement. Ces ateliers ont donné lieu à des compte-rendus disponibles sur le [site de NEC](https://pad.numerique-en-commun.fr/parcours-communs#) ainsi qu'une série de référentiels initiés, en support au tutoriel et dans la logique même de constitution de communs, dans l'idée d'accompagner concrètement la mise en œuvre des principes contenus dans le tutoriel. 
+Cette démarche a été initiée à l’occasion de [Numérique en Communs](http://numerique-en-commun.fr/) à Nantes en septembre dernier, dans le cadre du Parcours « Communs Numériques » composé de 5 ateliers répartis sur les 2 jours de l’événement. Ces ateliers ont donné lieu à des comptes-rendus disponibles sur le [site de NEC](https://pad.numerique-en-commun.fr/parcours-communs#) ainsi qu'une série de référentiels initiés, en support au tutoriel et dans la logique même de constitution de communs, dans l'idée d'accompagner concrètement la mise en œuvre des principes contenus dans le tutoriel. 
 
 ### Les ateliers
 
@@ -45,6 +45,6 @@ Retrouver la liste des contributeurs actuels du projet sur la [plateforme de dé
 
 ### Pour contribuer
 
-Toutes les ressources du projet sont disponible sur la [plateforme Framagit](https://framagit.org/inno3/tutoriel-communs-numeriques). 
+Toutes les ressources du projet sont disponibles sur la [plateforme Framagit](https://framagit.org/inno3/tutoriel-communs-numeriques). 
 
 Par ailleurs, n'hésitez pas à nous contacter pour venir contribuer au projet (nec@inno3.fr) et/ou à vous abonner à la [liste de diffusion du projet](https://framalistes.org/sympa/info/tutoriel-communs-numeriques).
