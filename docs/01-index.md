@@ -14,7 +14,7 @@ Pour répondre à un besoin croissant d’acteurs, publics mais également priv�
 
 Il s’agit donc d’apporter des pistes réponses concrètes à leurs interrogations, de lever peu à peu les barrières culturelles, techniques, organisationnelles, économiques souvent associées aux démarches d’ouverture et de mutualisation. 
 
-Ce travail prend la forme d'un tutoriel générique, instanciable (et instancié) pour des besoins spécifiques, auxquelles sont associées différents référentiels nécessaires à ce travail d'harmonisation et de vulgarisation.
+Ce travail prend la forme d'un tutoriel *générique*, instanciable (et instancié, par exemple par la [Mission Société Numérique](https://societenumerique.github.io/tutoriel)) pour des besoins spécifiques, auxquelles sont associées différents référentiels nécessaires à ce travail d'harmonisation et de vulgarisation.
 
 ## Un tutoriel pour qui ?
 
@@ -45,6 +45,6 @@ Retrouver la liste des contributeurs actuels du projet sur la [plateforme de dé
 
 ### Pour contribuer
 
-N'hésitez pas à nous contacter pour venir contribuer au projet.
+Toutes les ressources du projet sont disponible sur la [plateforme Framagit](https://framagit.org/inno3/tutoriel-communs-numeriques). 
 
-Vous pouvez aussi vous inscrire à la [liste de diffusion du projet](https://framalistes.org/sympa/info/tutoriel-communs-numeriques).
+Par ailleurs, n'hésitez pas à nous contacter pour venir contribuer au projet (nec@inno3.fr) et/ou à vous abonner à la [liste de diffusion du projet](https://framalistes.org/sympa/info/tutoriel-communs-numeriques).
