@@ -1,22 +1,50 @@
 # Accueil
 
-## Le pourquoi du tutoriel
-[introduction / World of commons / Age de la mutlitude]
+Bienvenue sur le site du projet « Tutoriel aux communs numériques ». Il s'agit d'une initiative impulsée par la [mission Société Numérique](https://societenumerique.gouv.fr/) (de l'Agence du numérique) et la [MedNum](https://lamednum.coop/) et coordonné par [Inno³](https://inno3.fr).
 
-Le numérique est la source d’un nouvel élan pour les mouvements des communs, ce n’est donc pas une surprise si de plus en plus d’industries se regroupent afin de faire émerger de tels communs comme alternatives viables aux logiques des acteurs dominants du numérique
+## Un commun numérique ?
 
-Ce phénomène repose néanmoins sur d’importants changements culturels, afin que tous les acteurs puissent pleinement bénéficier et contribuer à ces ressources communes. 
+Un commun désigne une ressource produite et/ou entretenue collectivement par une communauté d’acteurs hétérogènes, et gouvernée par des règles qui lui assurent son caractère collectif et partagé. 
+
+Il est dit numérique lorsque la ressource est numérique : logiciel, base de données, contenu numérique (texte, image, vidéo et/ou son), etc. Il est ainsi possible de parler de communs numériques en présence de bases de données Open Data coproduites et gouvernées collectivement, de Logiciels Libres/Open Source ou de contenus ouverts répondant aux mêmes règles.
+
+## Pourquoi ce tutoriel ?
+
+Pour répondre à un besoin croissant d’acteurs, publics mais également privés, qui souhaitent initier des démarches de communs numériques (soit pour ouvrir des ressources qu’ils développent ou détiennent, soit pour contribuer à des ressources tierces pré existantes ou à construire, etc.) et qui cherchent un accompagnement.
+
+Il s’agit donc d’apporter des pistes réponses concrètes à leurs interrogations, de lever peu à peu les barrières culturelles, techniques, organisationnelles, économiques souvent associées aux démarches d’ouverture et de mutualisation. 
+
+Ce travail prend la forme d'un tutoriel générique, instanciable (et instancié) pour des besoins spécifiques, auxquelles sont associées différents référentiels nécessaires à ce travail d'harmonisation et de vulgarisation.
+
+## Un tutoriel pour qui ?
 
 Ce tutoriel s’adresse à toutes celles et tous ceux qui souhaitent développer un projet de commun numérique, ainsi qu’à toutes les personnes – publiques comme privées – impliquées dans le maintien ou le développement de tels projets.
 
-Il a pour objectif de répondre aux principales questions qui entourent l’émergence et la pérennisation de ces communs numériques, au travers de 6 grandes thématiques reprenant les grandes étapes du déploiement d’un projet de commun numérique, et en apportant des ressources utiles pour accompagner les porteurs de projets à chacune de ces étapes. 
+## Notre démarche
 
-## La démarche
+### Numérique en Commun[s]
 
-dkojqsodkj
+Cette démarche a été initiée à l’occasion de [Numérique en Communs](http://numerique-en-commun.fr/) à Nantes en septembre dernier, dans le cadre du Parcours « Communs Numériques » composé de 5 ateliers répartis sur les 2 jours de l’événement. Ces ateliers ont donné lieu à des compte-rendus disponibles sur le [site de NEC](https://pad.numerique-en-commun.fr/parcours-communs#) ainsi qu'une série de référentiels initiés, en support au tutoriel et dans la logique même de constitution de communs, dans l'idée d'accompagner concrètement la mise en œuvre des principes contenus dans le tutoriel. 
+
+### Les ateliers
+
+La réflexion s'est ensuite poursuivie au cours d'un [meet-up organisé à la Maison du Libre et des Communs en octobre dernier](https://inno3.fr/evenements/meetup-contributeurs-du-parcours-communs-numeriques), l'occasion d'un temps d'échange permettant de dresser une première liste des questions autour desquelles structurer le tutoriel final.
+
+Dans le prolongement de cette démarche, une [soirée d'échange a été organisée à Bercy fin 2018](https://inno3.fr/evenements/soiree-de-presentation-du-tutoriel-communs-numeriques-le-1912-18h) afin de discuter autour de la première version du tutoriel pour les démarches de communs numériques (questions, réponses, ressources et exemples) et de réfléchir ensemble aux prochaines étapes de ce parcours collectif. 
+
+### La suite 
+
+Ces premiers travaux ont à présent vocation à être perfectionnés et/ou complétés par d'autres ressources et/ou contributeurs, dans une démarche de plus long terme, ouverte et collaborative afin de bâtir ainsi un état de l'art solide.
+
 
 ## Les contributeurs
 
 ### Contributeurs actuels
 
+Retrouver la liste des contributeurs actuels du projet sur la [plateforme de développement du projet](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/contributors.md).
+
 ### Pour contribuer
+
+N'hésitez pas à nous contacter pour venir contribuer au projet.
+
+Vous pouvez aussi vous inscrire à la [liste de diffusion du projet](https://framalistes.org/sympa/info/tutoriel-communs-numeriques).
