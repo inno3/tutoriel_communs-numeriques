@@ -12,12 +12,12 @@ Elle répertorie les ingrédients, les allergènes, la composition nutritionnell
 
 Ces données sont renseignées par des contributeurs (plus de 9000) répartis dans le monde entier. Considérées comme étant d'intérêt public, elles sont ouvertes et peuvent être utilisées par tous et pour tous usages.
 
->>> [Découvrir Open Food Facts](https://fr.openfoodfacts.org)
+[Découvrir Open Food Facts](https://fr.openfoodfacts.org)
 
 ###Communauté \& contributions
 
 La communauté d'Open Food Facts se compose en grande partie des contributeurs directs qui alimentent la base de données. Des consommateurs du monde entier aident ainsi à enrichir la base de données en photographiant les étiquettes des produits.
->>> [Page contributeurs d'Open Food Facts](https://fr.openfoodfacts.org/contributeurs)
+[Page contributeurs d'Open Food Facts](https://fr.openfoodfacts.org/contributeurs)
 
 Les contributeurs interviennent également sur d'autres besoins, nécessaires au développement et à pérennisation de la ressource : 
 
@@ -95,7 +95,7 @@ La communauté de Decidim se compose d’utilisateurs et de contributeurs hété
 
 Chaque contributeur est invité à participer au projet selon ses compétences et son temps disponible. 
 
->>>> [Page "Communauté" de Decidim](https://decidim.org/community/)
+[Page "Communauté" de Decidim](https://decidim.org/community/)
 
 ###Gouvernance
 
@@ -120,7 +120,7 @@ Date de création : 2004
 
 OpenStreetMap est un projet de cartographie libre et ouvert visant à constituer de manière collaborative une base de données géographiques en Open Data afin de permettre la création de cartes sous licences libres. 
 
->>>> Découvrir le projet [OpenStreetMap](https://www.openstreetmap.org/) 
+Découvrir le projet [OpenStreetMap](https://www.openstreetmap.org/) 
 
 ###Licences utilisées
 
