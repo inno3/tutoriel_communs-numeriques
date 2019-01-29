@@ -241,7 +241,7 @@ D’un point de vue du commun numérique, il est opportun d’anticiper les diff
 
 ***Ressources***
    * ***Liste des besoins de financement et dispositifs associés : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants, par typologie de financeurs et de besoins.***
-## 5.3. Existe-t-il des dispositifs de mutualisation à destination des communs ?
+### 5.3. Existe-t-il des dispositifs de mutualisation à destination des communs ?
 
 Par nature, les documents standardisés utilisés par les différents communs sont autant de sources de mutualisation possible, permettant notamment d’opérer une véritable transversalité technique, juridique et économique entre les différents communs. Il y a ainsi une sorte de *mutualisation by design.*
 
