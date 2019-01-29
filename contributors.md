@@ -17,6 +17,7 @@ Par ordre alphabétique
 * Valentin Chaput
 * Patrick Cheene
 * Caroline Corbal 
+* Laurane Coudriet
 * Anne-Lise Coudry
 * Amandine Crambes
 * Delphine Daux
