@@ -1,4 +1,3 @@
-# Accueil
 
 ![NEC](images/LogoNEC_siteweb.png) 
 
