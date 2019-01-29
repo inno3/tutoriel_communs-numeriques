@@ -36,6 +36,7 @@ Par ordre alphabétique
 * Julien Lecaille
 * Oriane Ledroit 
 * Christophe MAHAIS
+* Lionel Maurel
 * Roxane Maurel
 * Denis Pansu
 * Valérie Peugeot
