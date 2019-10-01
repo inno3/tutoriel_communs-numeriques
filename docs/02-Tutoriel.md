@@ -202,7 +202,7 @@ Les licences libres ont enfin l’avantage particulièrement fort d’être stan
 
 
 ***Ressources***
-   * ***[Mooc Comprendre l'Open Source](https://framatube.org/video-channels/e4985792-98ca-49be-a1aa-bceecd1c8051/videos)**
+   * ***[Mooc Comprendre l'Open Source](https://framatube.org/video-channels/e4985792-98ca-49be-a1aa-bceecd1c8051/videos)***
    * ***[Veni, Vidi, Libri : le projet de l’association Veni Vedi Libri](vvlibri.org/fr) répondra aux principales questions rencontrées par des communs numériques.***
    * ***[La « politique » Framabook et les licences libres (par C. Masutti et B. Jean)](https://framablog.org/2013/10/16/framabook-et-licences-libres/) : document détaillant l’articulation du régime des licences, en matière de gestion de la propriété intellectuelle, et des différents usages susceptibles d’être sanctionnés sur la base d’un autre fondement.***
 
