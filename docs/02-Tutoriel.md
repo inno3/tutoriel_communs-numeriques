@@ -88,11 +88,7 @@ Ces précautions d’usage mises en œuvre – autant pour le contributeur que l
 
 
 ***Ressources***
-* <object data="https://framagit.org/vbachelet/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf" type="application/pdf" width="700px" height="700px">
-    <embed src="https://framagit.org/vbachelet/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf">
-        <p> Vous pouvez également télécharger et/ou modifier cette <a href="https://framagit.org/vbachelet/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf">grille d'évaluation de la contribution</a>.</p>
-    </embed>
-</object>
+![Grille contribution](images/1_Grille_OpportuniteContribution.png)
 * ***[Grille d’opportunité pour la contribution](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf) : référentiel coconstruit listant un certain nombre de facteurs susceptible de justifier et rationaliser la contribution à un commun numérique.***
 * [Politique de contribution open-source de la DINSIC](https://disic.github.io/politique-de-contribution-open-source/)
    
