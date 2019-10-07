@@ -74,7 +74,7 @@ De la même façon, il est nécessaire de définir et de faire respecter un cadr
 Engager le développement d’un commun nécessite donc un engagement sur la durée, qui ne se résorbera que lorsqu’une communauté suffisante aura rejoint le projet.
 
 ***Ressources***
-Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](Pre-Atelier-01)
+Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](https://vbachelet.frama.io/tutoriel-communs-numeriques/Pre-Atelier-01/)
 
 ## 2. Identifier 
 
@@ -146,7 +146,7 @@ Il est important de comprendre que ces différents besoins peuvent être couvert
 **Ressources**
 
 * Sur notre framagit, vous pourrez retrouver la [Liste des besoins fréquents d’un commun](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/2_Tableau_OrganiserLaContribution.odt) (référentiel coconstruit listant un certain nombre de besoins fréquents formalisés au sein de projets de commun numérique), afin de la télécharger pour la compléter et l'adapter à votre commun. 
-* Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](docs/Pre-Atelier-02)
+* Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](https://vbachelet.frama.io/tutoriel-communs-numeriques/Pre-Atelier-02/)
 
 
 ### 3.2. Quel cadre mettre en place pour faciliter la contribution à la ressource ? 
@@ -250,7 +250,7 @@ Là encore, les modèles sont divers et variés et beaucoup restent à construir
 
 ## 5. Financer 
 
-### 5.1. Quand est-il pertinent de financer le développement d'un commun \& que faut-il financer ?
+### 5.1. Quand est-il pertinent de financer le développement d'un commun & que faut-il financer ?
 
 Que la pérennité du commun repose sur la définition d’un modèle économique (cf supra question 4.5 Faut-il associer un modèle économique au commun numérique ?) ou non, il y aura toujours un certain nombre de financements à assurer : directement par l’organisation conçue pour soutenir le commun, ou indirectement, grâce aux contributeurs du commun numérique.
 
@@ -269,7 +269,7 @@ Dès lors que ces flux financiers existent, soit au bénéfice du commun numéri
 D’un point de vue du commun numérique, il est opportun d’anticiper les différentes modalités de financements organisés ainsi que les différents besoins susceptibles d’être ainsi pourvus. Compte tenu des enjeux en termes de transparence et de gouvernance, et des valeurs associées aux communs numériques, de telles sources de financement pourront être clairement définies ainsi que les modalités d’affectation des sommes.
 
 ***Ressources***
-Liste des besoins de financement et dispositifs associés : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants, par typologie de financeurs et de besoins.***
+Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées au financement des communs [ici](https://vbachelet.frama.io/tutoriel-communs-numeriques/Pre-Atelier-04/)
 
 ### 5.3. Existe-t-il des dispositifs de mutualisation à destination des communs ?
 
