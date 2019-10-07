@@ -177,6 +177,7 @@ select {
 }
 .navbar {
     display: none;
+    color: #000056
 }
 .table td, .table th {
     background-color: #fff!important;
