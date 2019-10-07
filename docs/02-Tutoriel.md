@@ -18,7 +18,7 @@ Il a pour objectif de répondre aux principales questions qui entourent l’éme
 
 #### 1.1.1. Comment se caractérise un commun numérique ? 
 
-Un commun désigne une ressource produite et/ou entretenue collectivement par une communauté d’acteurs hétérogènes, et gouvernée par des règles qui lui assurent son caractère collectif et partagé.
+Un commun désigne une ressource produite et/ou entretenue collectivement par une communauté d’acteurs hétérogènes, et gouvernée démocratiquement selon des règles qui lui assurent son caractère collectif et partagé (cf 4. Maintenir/Pérenniser).
 
 [Lien wikipédia](https://fr.wikipedia.org/wiki/Biens\_communs\_num%C3%A9riques)
 
@@ -29,6 +29,18 @@ Il est dit numérique lorsque la ressource est dématérialisée : logiciel, bas
 Les communs numériques ont des caractéristiques nouvelles : l’usage de la ressource par les uns ne limite pas les possibilités d’usage par les autres (la ressource est non rivale), et sa préservation ne passe pas par la réservation du droit d'usage à une communauté restreinte (la ressource est non-exclusive). 
 
 Ainsi, les communs numériques gagnent à être partagés, car ce partage augmente directement la valeur d'usage de la ressource et permet par ailleurs d’étendre la communauté qui la préservera. Le numérique est donc à l’origine du développement de communs d’un nouveau genre *par différenciation avec les communs naturels ou matériels*, ouverts et partagés, accroissant d’autant plus leur potentiel. 
+
+### 1.1.3. Communs numériques et logiciels libres
+
+Ainsi définis comme des ressources non-exclusives et non-rivales produites et/ou entretenues collectivement par une communauté d’acteurs hétérogènes, et gouvernées par des règles qui assurent leur caractère collectif et partagé, les communs numériques pourraient être assimilés aux logiciels libres.
+Or, il existe entre les deux notions deux différences majeures, qui seront à la source de difficultés pour tout projet de commun numérique désireux de se structurer avec pour seul cadre juridique une licence libre : la gouvernance démocratique et le partage de la valeur.
+La gestion démocratique de la ressource est en effet une caractéristique essentielle des communs  numériques, mais qui peut faire défaut à certains projets libres, n’étant pas envisagée par les licences libres. Cette difficulté peut cependant être rapidement surmontée par l’adoption d’un cadre structurant dépassant la seule licence (statuts, charte, etc. - cf. question 4.1. Faut-il formaliser des règles pour pérenniser le commun numérique ?).
+A l’inverse, la question du partage de la valeur générée pose plus de difficultés.
+En effet, la logique du logiciel libre est d’en assurer la dissémination la plus large possible et sans restriction, la pérennisation du logiciel étant assurée par son usage par le plus grand nombre.
+A l’inverse, l’idée au cœur même de la notion des communs est la préservation d’une ressource par une communauté afin de pouvoir en retour tirer profit de cette ressource, selon un principe de réciprocité.
+Ainsi, certains projets de communs numériques, afin d’assurer cette réciprocité et une juste valorisation du travail de maintenance et de développement de la ressource numérique, ont fait le choix de limiter les droits d’accès à et/ou de prélèvement sur cette ressource, dérogeant ainsi aux standards du Libre et de l’open-source.
+Dans le même temps, plusieurs éditeurs de logiciels libres ont adopté des licences non reconnues comme libres ou open-source, afin d’éviter le phénomène de captation de la valeur générée par la ressource par des acteurs ne contribuant pas à son entretien.
+On voit ainsi qu’il existe des contradictions entre les principes des communs numériques et ceux des logiciels libres. Toutefois de nouvelles solutions sont en cours d’élaboration afin d’assurer la valorisation du travail de développement et maintien des communs numériques tout en respectant les définitions du Libre et de l’open-source. Ces solutions se fondent notamment sur la licence de marque ou les smart-contracts.
 
 ### 1.2. Où trouve-t-on des communs numériques ? Dans quels secteurs ?
 
@@ -61,6 +73,9 @@ De la même façon, il est nécessaire de définir et de faire respecter un cadr
 
 Engager le développement d’un commun nécessite donc un engagement sur la durée, qui ne se résorbera que lorsqu’une communauté suffisante aura rejoint le projet.
 
+***Ressources***
+Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](docs/Pre-Atelier-01)
+
 ## 2. Identifier 
 
 ### 2.1. Où trouver des communs numériques susceptibles de répondre à des besoins spécifiques ?
@@ -88,8 +103,10 @@ Ces précautions d’usage mises en œuvre – autant pour le contributeur que l
 
 
 ***Ressources***
-![Grille contribution](images/1_Grille_OpportuniteContribution.png)
-Vous pouvez retrouver cette [Grille d’opportunité pour la contribution](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf) afin de la télécharger et de la modifier sur notre framagit
+![Grille contribution](images/1_Grille_OpportuniteContribution-1.png)
+![Grille contribution](images/1_Grille_OpportuniteContribution-2.png)
+Sur notre framagit, vous pourrez retrouver cette [Grille d’opportunité pour la contribution](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.odt) afin de la télécharger et de la modifier.
+
 Nous vous invitons également à consulter la [politique de contribution open-source de la DINSIC](https://disic.github.io/politique-de-contribution-open-source/)
    
 ### 2.3. Comment évaluer l'opportunité d'amorcer un commun numérique ?
@@ -107,8 +124,13 @@ Par ailleurs, une autre solution peut consister, non pas à développer votre re
 
 
 ***Ressources***
-   * ***[Grille d’opportunité pour la conception d’un commun](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteOuverture.pdf) : référentiel coconstruit listant un certain nombre de facteurs susceptibles de justifier et rationaliser une démarche de conception de commun numérique***.
- 
+
+![Grille ouverture](images/1_Grille_OpportuniteOuverture-1.png)
+![Grille ouverture](images/1_Grille_OpportuniteOuverture-2.png)
+
+Sur notre framagit, vous pourrez retrouver cette [Grille d’opportunité pour la conception d’un commun](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteOuverture.odt) afin de la télécharger et de la modifier.
+
+
 ## 3. Produire 
 
 Dans une démarche collaborative de production de communs numériques, il est nécessaire d’identifier précisément et d’isoler chaque besoin susceptible d’être couvert par un contributeur, afin de permettre dans un second temps à toute personne de proposer une contribution la plus utile au projet.
@@ -121,9 +143,12 @@ En matière de commun numérique, de multiples besoins fréquents s’ajoutent �
    * Les besoins spécifiques à la dimension collaborative et inclusive du commun numérique : assurer la médiation entre les différents contributeurs, susciter la contribution par divers mécanismes, etc. 
 Il est important de comprendre que ces différents besoins peuvent être couverts par différentes communautés d’acteurs (graphistes, développeurs, designers, universitaires, techniciens, adminsys, etc.) et que chacune de ces communautés doit bénéficier d’outils adaptés à un travail collaboratif, de processus spécifiques,  voire d’un cadre de contribution qui leur sont propres.
 
-**Ressource**
-   * ***[Liste des besoins fréquents d’un commun](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/2_Tableau_OrganiserLaContribution.pdf) : référentiel coconstruit listant un certain nombre de besoins fréquents formalisés au sein de projets de commun numérique.***
- 
+**Ressources**
+
+* Sur notre framagit, vous pourrez retrouver la [Liste des besoins fréquents d’un commun](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/2_Tableau_OrganiserLaContribution.odt) (référentiel coconstruit listant un certain nombre de besoins fréquents formalisés au sein de projets de commun numérique), afin de la télécharger pour la compléter et l'adapter à votre commun. 
+* Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](docs/Pre-Atelier-02)
+
+
 ### 3.2. Quel cadre mettre en place pour faciliter la contribution à la ressource ? 
 
 Une fois les besoins définis et les communautés identifiées (cf. questions 3.1 Qui peut répondre aux besoins de développement du commun et de quelle manière ? ), un cadre doit être formalisé afin d’inciter, d’accueillir et de faciliter les contributions de ces communautés. Ce n’est qu’à cette condition que seront « transformées » les volontés de contributions en contributions réelles, chaque obstacle subsistant rendant moins certaine la contribution et plus difficile son intégration dans le commun numérique.
@@ -140,7 +165,9 @@ Ce cadre est constitutif de l’environnement ouvert et inclusif au sein duquel 
 
 ***Ressource***
 
-   * ***[Tableau des outils et processus contributifs](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/2_Tableau_OrganiserLaContribution.pdf) : référentiel coconstruit listant les outils et processus susceptibles d’être mis en place afin de susciter et accueillir les contributions de différentes familles de contributeurs, en fonction des bénéfices attendus de ces contributions.***
+![Tableau contribution](images/2_Tableau_OrganiserLaContribution-2.png)
+![Tableau contribution](images/2_Tableau_OrganiserLaContribution-3.png)
+Vous pourrez retrouver ce [Tableau des outils et processus contributifs](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/2_Tableau_OrganiserLaContribution.pdf) sur notre framagit, afin de vous emparer de ce référentiel coconstruit listant les outils et processus susceptibles d’être mis en place afin de susciter et accueillir les contributions de différentes familles de contributeurs, en fonction des bénéfices attendus de ces contributions.
  
 ## 4. Maintenir / Pérenniser 
 
@@ -150,7 +177,7 @@ Ce statut n’est néanmoins pas automatique, et nécessite notamment la formali
 
 ### 4.1. Faut-il formaliser des règles pour pérenniser le commun numérique ?
 
-En bref, OUI. La mise en place de ce cadre est essentielle afin d’assurer la confiance entre les contributeurs et ainsi pérenniser le développement du projet. En effet, tout risque d’« appropriation » (d’ « enclosure ») non souhaitée sera très mal vécu par les membres de la communauté et doit être exclu.
+En bref, En bref, OUI. La mise en place de ce cadre est essentielle afin d’assurer la confiance entre les contributeurs et ainsi pérenniser le développement du projet. En effet, tout risque d’« appropriation » (d’ « enclosure ») non souhaitée sera très mal vécu par les membres de la communauté et doit être exclu. A cette fin, il est essentielle de mettre en place une gouvernance démocratique du commun, laissant la possibilité à chaque contributeur de s'exprimer, ainsi que d'être force de proposition.
 
 Ce cadre regroupe l’ensemble des documents et pratiques structurantes à mettre en place afin de régir la collaboration des contributeurs au commun et prend différentes formes (des statuts, une charte de valeurs, la licence attachée à la ressource, etc.). 
 
@@ -158,9 +185,9 @@ Chaque cadre de collaboration est unique, il s’adapte aux enjeux et problémat
 
 
 ***Ressources***
-
-   * ***[Piliers & lignes directrices pour favoriser la pérennité d’un commun](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/3_PiliersPerenniteCommuns.pdf) : exemples d'éléments clé ayant vocation à donner confiance  l’ensemble des parties prenantes en leur fournissant un environnement sécurisant et propice à la création.***
-   * ***[Méthodologie pour définir le cadre de collaboration d’un projet](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/M%C3%A9thodologie%20SpeedBoat%20-%20Cadre%20de%20collaboration.pdf) : méthodologie pour la conduite d’un exercice collectif dit « du speedboat », qui a pour objectif de lister les leviers, freins et obstacles rencontrés par le projet ou qui peuvent se présenter à lui. Cet exercice permet également d’identifier les éléments structurants les plus adaptés pour tirer profit des leviers et anticiper les freins et obstacles potentiels.***
+![PiliersCommuns](images/3_PiliersPerenniteCommuns-1.png)
+![PiliersCommuns](images/3_PiliersPerenniteCommuns-2.png)
+Ces piliers & lignes directrices pour favoriser la pérennité d’un commun constituent des exemples d'éléments-clés ayant vocation à donner confiance  l’ensemble des parties prenantes en leur fournissant un environnement sécurisant et propice à la création. Vous pourrez en trouver une version éditable sur notre framagit; ainsi qu'une [Méthodologie pour définir le cadre de collaboration d’un projet](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/M%C3%A9thodologie%20SpeedBoat%20-%20Cadre%20de%20collaboration.pdf) permettant la conduite d’un exercice collectif dit « du speedboat », qui a pour objectif de lister les leviers, freins et obstacles rencontrés par le projet ou qui peuvent se présenter à lui. Cet exercice permet également d’identifier les éléments structurants les plus adaptés pour tirer profit des leviers et anticiper les freins et obstacles potentiels.***
 
 ### 4.2. Quelle gouvernance prévoir pour encadrer les relations entre les acteurs ?
 
@@ -176,9 +203,9 @@ Par ailleurs, si la mise en place d’une gouvernance est essentielle, il n’ex
 
 
 ***Ressources***
-
-   * ***[Exemples de structurations juridiques constituées autour de communs numériques](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/Exemples_StructuresJuridiques_Communs.pdf) : tableau synthétique basé sur les projets détaillés en atelier permettant de présenter les différentes structurations juridiques formalisées.***
-   * ***[Exemples de gouvernance](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/ExemplesChartes-CadresCollaboration.pdf) : exemples des chartes rédigées par d’autres projets, notamment Federation et La Fabrique des mobilités.***
+Sur notre framagit, vous pourrez retrouver :
+* ***[Des exemples de structurations juridiques constituées autour de communs numériques](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/Exemples_StructuresJuridiques_Communs.pdf) : tableau synthétique basé sur les projets détaillés en atelier permettant de présenter les différentes structurations juridiques formalisées.***
+* ***[Des exemples de gouvernance](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/ExemplesChartes-CadresCollaboration.pdf) : exemples des chartes rédigées par d’autres projets, notamment Federation et La Fabrique des mobilités.***
 
 ### 4.3. À quels enjeux juridiques la communauté doit-elle répondre ?
 
@@ -186,7 +213,7 @@ Le droit se manifestant à chaque collaboration, tout projet de commun numériqu
 
 Les enjeux juridiques peuvent ainsi être multiples :
 
-   * **Concernant le développement de la ressource** : la licence du projet (cf question 4.4 Pourquoi choisir une licence libre pour diffuser le commun numérique ?), les contrats avec les contributeurs, la marque, voire les brevets relatifs au projet et tous les autres aspects juridiques spécifiques à une réglementation (notamment les règles en matière d’export, de santé, de chiffrement, etc.). Des référentiels existent ; 
+   * **Concernant le développement de la ressource** : la licence du projet (cf question 4.4. Pourquoi choisir une licence libre pour diffuser le commun numérique ?), les contrats avec les contributeurs, la marque, voire les brevets relatifs au projet et tous les autres aspects juridiques spécifiques à une réglementation (notamment les règles en matière d’export, de santé, de chiffrement, etc.). Des référentiels existent ; 
    * **Concernant l’organisation des relations avec des tiers** : les prestations, les conventions de partenariats, les suivis de subventions ou des dons, les adhésions croisées ou encore les actions en justice.
 Ces enjeux juridiques sont importants à traiter, au risque sinon d’en faire peser la charge sur quelques contributeurs personnellement. Relativement communs aux projets de communs numériques, ils sont parfois mutualisés au sein de « fondations parapluies ». 
 
@@ -233,7 +260,7 @@ De tels financements doivent enfin être strictement limités aux besoins réels
 
 
 ***Ressources***
-   * ***[Liste des besoins de financement et dispositifs associés](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/4_Panorama_FinancementsActeursModalites.ods) : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants, par typologie de financeurs et de besoins.***
+[Liste des besoins de financement et dispositifs associés](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/4_Panorama_FinancementsActeursModalites.ods) : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants, par typologie de financeurs et de besoins.***
 
 ### 5.2. Comment gérer les financements externes soutenant la production du commun ?
 
@@ -242,7 +269,7 @@ Dès lors que ces flux financiers existent, soit au bénéfice du commun numéri
 D’un point de vue du commun numérique, il est opportun d’anticiper les différentes modalités de financements organisés ainsi que les différents besoins susceptibles d’être ainsi pourvus. Compte tenu des enjeux en termes de transparence et de gouvernance, et des valeurs associées aux communs numériques, de telles sources de financement pourront être clairement définies ainsi que les modalités d’affectation des sommes.
 
 ***Ressources***
-   * ***Liste des besoins de financement et dispositifs associés : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants, par typologie de financeurs et de besoins.***
+Liste des besoins de financement et dispositifs associés : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants, par typologie de financeurs et de besoins.***
 
 ### 5.3. Existe-t-il des dispositifs de mutualisation à destination des communs ?
 
@@ -270,4 +297,5 @@ Dans une approche collaborative, il peut être intéressant de prévoir des ress
 
 
 ***Ressources***
-   * ***[Liste d’argumentaires](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/5_Argumentaires_DisseminationCommuns.pdf) : référentiel coconstruit listant les besoins un certain nombre d’arguments susceptibles d’être mis en avant afin de communiquer sur le caractère particulier du commun et les avantages associés.***
+![Argumentaire](images/5_Argumentaires_DisseminationCommuns-1.png)
+Vous pourrez retrouver cet argumentaire ainsi que d'autres à destination de publics différents sur notre frmagit : [Liste d’argumentaires](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/5_Argumentaires_DisseminationCommuns.pdf). Chaque argumentaire constitue un référentiel coconstruit listant les besoins un certain nombre d’arguments susceptibles d’être mis en avant afin de communiquer sur le caractère particulier du commun et les avantages associés.
