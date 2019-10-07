@@ -52,7 +52,7 @@ En parallèle, le tutoriel ainsi mis à disposition a vocation à être saisi pa
 
 ### Contributeurs actuels
 
-Retrouver la liste des contributeurs actuels du projet sur la [plateforme de développement du projet](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/contributors.md).
+Retrouver la liste des contributeurs actuels du projet [ici](#contributors/)
 
 ### Pour contribuer
 
