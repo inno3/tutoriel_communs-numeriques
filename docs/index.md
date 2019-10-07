@@ -52,7 +52,7 @@ En parallèle, le tutoriel ainsi mis à disposition a vocation à être saisi pa
 
 ### Contributeurs actuels
 
-Retrouver la liste des contributeurs actuels du projet [ici](#contributors/)
+Retrouver la liste des contributeurs actuels du projet [ici](https://vbachelet.frama.io/tutoriel-communs-numeriques/contributors/)
 
 ### Pour contribuer
 

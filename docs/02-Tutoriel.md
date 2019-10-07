@@ -50,6 +50,7 @@ Plus spécifiquement, pour un acteur public, le recours au modèle des communs p
 
 Lien : [Loi pour une République Numérique](https://www.economie.gouv.fr/republique-numerique)
 
+
 ### 1.4. À quoi engage le développement d'un commun numérique ?
 
 Les bénéfices qui précèdent restent néanmoins les fruits des efforts qui accompagnent nécessairement une telle démarche. Plus que la simple production ou ouverture d’une ressource, le développement d’un projet de commun numérique impose le maintien d’une vigilance forte à l’égard de la ressource, mais aussi au bénéfice de la communauté et de ses règles de gouvernance.
@@ -87,6 +88,7 @@ Ces précautions d’usage mises en œuvre – autant pour le contributeur que l
 
 
 ***Ressources***
+* ![Grille d’opportunité pour la contribution](blob:null/f3df7577-bce6-4f8f-91f3-4c1df0b27911)
    * ***[Grille d’opportunité pour la contribution](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf) : référentiel coconstruit listant un certain nombre de facteurs susceptible de justifier et rationaliser la contribution à un commun numérique.***
    * [Politique de contribution open-source de la DINSIC](https://disic.github.io/politique-de-contribution-open-source/)
    
