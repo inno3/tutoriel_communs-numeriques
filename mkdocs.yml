@@ -1,2 +1,10 @@
 site_name: Tutoriel « Communs numériques »
 site_url: http://inno3.frama.io/tutoriel-communs-numeriques/
+
+nav:
+  - Home: index.md
+  - Tutoriel: 02-Tutoriel.md
+  - Ressources: 03-Ressources.md
+  - Exemples: 04-Exemples.md
+  - Contribuer: 05-Contribuer.md
+
