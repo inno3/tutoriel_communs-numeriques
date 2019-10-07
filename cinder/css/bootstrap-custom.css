@@ -2850,7 +2850,7 @@ textarea.input-group-sm>.form-control, textarea.input-group-sm>.input-group-addo
     border-top: 1px solid transparent;
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.1);
     -webkit-overflow-scrolling: touch;
-    color: #000056;
+    color:#000056;
 }
 .navbar-collapse:before, .navbar-collapse:after {
     display: table;
@@ -2907,6 +2907,7 @@ textarea.input-group-sm>.form-control, textarea.input-group-sm>.input-group-addo
 }.container>.navbar-header, .container>.navbar-collapse {
     margin-right: -15px;
     margin-left: -15px;
+    color:#000056;
 }
 @media(min-width:768px) {
     .container>.navbar-header, .container>.navbar-collapse {
