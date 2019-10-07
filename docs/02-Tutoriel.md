@@ -88,9 +88,13 @@ Ces précautions d’usage mises en œuvre – autant pour le contributeur que l
 
 
 ***Ressources***
-* ![Grille d’opportunité pour la contribution](blob:null/f3df7577-bce6-4f8f-91f3-4c1df0b27911)
-   * ***[Grille d’opportunité pour la contribution](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf) : référentiel coconstruit listant un certain nombre de facteurs susceptible de justifier et rationaliser la contribution à un commun numérique.***
-   * [Politique de contribution open-source de la DINSIC](https://disic.github.io/politique-de-contribution-open-source/)
+* <object data="https://framagit.org/vbachelet/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf" type="application/pdf" width="700px" height="700px">
+    <embed src="https://framagit.org/vbachelet/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf">
+        <p> Vous pouvez également télécharger et/ou modifier cette <a href="https://framagit.org/vbachelet/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf">grille d'évaluation de la contribution</a>.</p>
+    </embed>
+</object>
+* ***[Grille d’opportunité pour la contribution](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/1_Grille_OpportuniteContribution.pdf) : référentiel coconstruit listant un certain nombre de facteurs susceptible de justifier et rationaliser la contribution à un commun numérique.***
+* [Politique de contribution open-source de la DINSIC](https://disic.github.io/politique-de-contribution-open-source/)
    
 ### 2.3. Comment évaluer l'opportunité d'amorcer un commun numérique ?
 
