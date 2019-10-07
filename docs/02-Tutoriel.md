@@ -30,7 +30,7 @@ Les communs numériques ont des caractéristiques nouvelles : l’usage de la re
 
 Ainsi, les communs numériques gagnent à être partagés, car ce partage augmente directement la valeur d'usage de la ressource et permet par ailleurs d’étendre la communauté qui la préservera. Le numérique est donc à l’origine du développement de communs d’un nouveau genre *par différenciation avec les communs naturels ou matériels*, ouverts et partagés, accroissant d’autant plus leur potentiel. 
 
-### 1.1.3. Communs numériques et logiciels libres
+#### 1.1.3. Communs numériques et logiciels libres
 
 Ainsi définis comme des ressources non-exclusives et non-rivales produites et/ou entretenues collectivement par une communauté d’acteurs hétérogènes, et gouvernées par des règles qui assurent leur caractère collectif et partagé, les communs numériques pourraient être assimilés aux logiciels libres.
 Or, il existe entre les deux notions deux différences majeures, qui seront à la source de difficultés pour tout projet de commun numérique désireux de se structurer avec pour seul cadre juridique une licence libre : la gouvernance démocratique et le partage de la valeur.
