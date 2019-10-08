@@ -78,6 +78,7 @@ De la même façon, il est nécessaire de définir et de faire respecter un cadr
 Engager le développement d’un commun nécessite donc un engagement sur la durée, qui ne se résorbera que lorsqu’une communauté suffisante aura rejoint le projet.
 
 **Ressources**
+
 Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](https://vbachelet.frama.io/tutoriel-communs-numeriques/Pre-Atelier-01/)
 
 ## 2. Identifier 
