@@ -92,7 +92,7 @@ Il n’existe pas à l’heure actuelle d’annuaires répertoriant tous les pro
 
 En l’absence d’un telle initiative pour le secteur dans lequel s’inscrit votre besoin, il peut alors être intéressant de se tourner vers des acteurs plus généralistes, tels que l’Assemblée des communs ou la Coop des communs, qui relient de nombreux projets.
 
-**Liste d'exemples de communs numériques[à compléter](https://mypads.framapad.org/mypads/?/mypads/group/atelier-tuto-commun-bpudv7pb/pad/view/exemples-de-communs-numeriques-19m6b7ws)**
+**Liste d'exemples de communs numériques [à compléter](https://mypads.framapad.org/mypads/?/mypads/group/atelier-tuto-commun-bpudv7pb/pad/view/exemples-de-communs-numeriques-19m6b7ws)**
 
 ### 2.2. Comment évaluer l'opportunité de contribuer à un commun numérique ?
 
@@ -147,6 +147,7 @@ Il est important de comprendre que ces différents besoins peuvent être couvert
 
 
 **Ressources**
+
 * Sur notre framagit, vous pourrez retrouver la [Liste des besoins fréquents d’un commun](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/2_Tableau_OrganiserLaContribution.odt) (référentiel coconstruit listant un certain nombre de besoins fréquents formalisés au sein de projets de commun numérique), afin de la télécharger pour la compléter et l'adapter à votre commun. 
 * Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées à l'identification des ressources [ici](https://vbachelet.frama.io/tutoriel-communs-numeriques/Pre-Atelier-02/)
 
@@ -156,15 +157,16 @@ Il est important de comprendre que ces différents besoins peuvent être couvert
 Une fois les besoins définis et les communautés identifiées (cf. [3.1. Qui peut répondre aux besoins de développement du commun et de quelle manière ?](https://vbachelet.frama.io/tutoriel-communs-numeriques/02-Tutoriel/#31-qui-peut-repondre-aux-besoins-de-developpement-du-commun-et-de-quelle-maniere) ), un cadre doit être formalisé afin d’inciter, d’accueillir et de faciliter les contributions de ces communautés. Ce n’est qu’à cette condition que seront « transformées » les volontés de contributions en contributions réelles, chaque obstacle subsistant rendant moins certaine la contribution et plus difficile son intégration dans le commun numérique.
 
 Plusieurs éléments doivent être considérés afin de mettre en place un cadre efficace pour structurer la contribution à la ressource : 
-   * **Un outillage spécifique nécessaire pour favoriser les contributions collaboratives**, tel un wiki pour la documentation, une forge logicielle pour le développement, etc. 
-   * **Des processus particuliers afin de fluidifier les contributions**, par exemple une politique de traduction afin d’intégrer les contributions dans le cadre de l’internationalisation du projet; 
-   * **Des modalités spécifiques de contributions**, par exemple pour gérer les droits de propriété intellectuelle des développeurs tiers salariés – cf. [4.1 Faut-il formaliser des règles pour pérenniser le commun numérique ?](https://vbachelet.frama.io/tutoriel-communs-numeriques/02-Tutoriel/#41-faut-il-formaliser-des-regles-pour-perenniser-le-commun-numerique).
+
+* **Un outillage spécifique nécessaire pour favoriser les contributions collaboratives**, tel un wiki pour la documentation, une forge logicielle pour le développement, etc. 
+* **Des processus particuliers afin de fluidifier les contributions**, par exemple une politique de traduction afin d’intégrer les contributions dans le cadre de l’internationalisation du projet; 
+* **Des modalités spécifiques de contributions**, par exemple pour gérer les droits de propriété intellectuelle des développeurs tiers salariés – cf. [4.1 Faut-il formaliser des règles pour pérenniser le commun numérique ?](https://vbachelet.frama.io/tutoriel-communs-numeriques/02-Tutoriel/#41-faut-il-formaliser-des-regles-pour-perenniser-le-commun-numerique).
 Toutes ces règles doivent être publiées de manière transparente. Elles peuvent évoluer en fonction de la vie du projet, mais gagnent à être anticipées afin de fluidifier les processus dès l’arrivée de nouveaux contributeurs. 
 
 Ce cadre est constitutif de l’environnement ouvert et inclusif au sein duquel plusieurs communautés pourront cohabiter, il devra ensuite être accompagné d’une démarche «classique» d’animation de communauté, en interne comme en externe, afin de «faire vivre» le projet au travers des personnes qui le composent.
 
 
-**Ressource**
+**Ressources**
 
 ![Tableau contribution](images/2_Tableau_OrganiserLaContribution-2.png)
 ![Tableau contribution](images/2_Tableau_OrganiserLaContribution-3.png)
@@ -204,7 +206,9 @@ Par ailleurs, si la mise en place d’une gouvernance est essentielle, il n’ex
 
 
 **Ressources**
+
 Sur notre framagit, vous pourrez retrouver :
+
 * [Des exemples de structurations juridiques constituées autour de communs numériques](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/Exemples_StructuresJuridiques_Communs.pdf) : tableau synthétique basé sur les projets détaillés en atelier permettant de présenter les différentes structurations juridiques formalisées.
 * [Des exemples de gouvernance](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/ressources/ExemplesChartes-CadresCollaboration.pdf) : exemples des chartes rédigées par d’autres projets, notamment Federation et La Fabrique des mobilités.
 
@@ -213,12 +217,14 @@ Sur notre framagit, vous pourrez retrouver :
 Le droit se manifestant à chaque collaboration, tout projet de commun numérique devra s’organiser pour appréhender et utiliser les instruments juridiques lui permettant de renforcer le développement du projet, favoriser la confiance vis-à-vis des acteurs extérieurs du projet et accélérer l’innovation portée par le projet.
 
 Les enjeux juridiques peuvent ainsi être multiples :
-   * **Concernant le développement de la ressource** : la licence du projet (cf. [4.4. Pourquoi choisir une licence libre pour diffuser le commun numérique ?](https://vbachelet.frama.io/tutoriel-communs-numeriques/02-Tutoriel/#44-pourquoi-choisir-une-licence-libre-pour-diffuser-le-commun-numerique)), les contrats avec les contributeurs, la marque, voire les brevets relatifs au projet et tous les autres aspects juridiques spécifiques à une réglementation (notamment les règles en matière d’export, de santé, de chiffrement, etc.). Des référentiels existent ; 
-   * **Concernant l’organisation des relations avec des tiers** : les prestations, les conventions de partenariats, les suivis de subventions ou des dons, les adhésions croisées ou encore les actions en justice.
-Ces enjeux juridiques sont importants à traiter, au risque sinon d’en faire peser la charge sur quelques contributeurs personnellement. Relativement communs aux projets de communs numériques, ils sont parfois mutualisés au sein de «fondations parapluies». 
+
+*    **Concernant le développement de la ressource** : la licence du projet (cf. [4.4. Pourquoi choisir une licence libre pour diffuser le commun numérique ?](https://vbachelet.frama.io/tutoriel-communs-numeriques/02-Tutoriel/#44-pourquoi-choisir-une-licence-libre-pour-diffuser-le-commun-numerique)), les contrats avec les contributeurs, la marque, voire les brevets relatifs au projet et tous les autres aspects juridiques spécifiques à une réglementation (notamment les règles en matière d’export, de santé, de chiffrement, etc.). Des référentiels existent ; 
+*    **Concernant l’organisation des relations avec des tiers** : les prestations, les conventions de partenariats, les suivis de subventions ou des dons, les adhésions croisées ou encore les actions en justice.
+* Ces enjeux juridiques sont importants à traiter, au risque sinon d’en faire peser la charge sur quelques contributeurs personnellement. Relativement communs aux projets de communs numériques, ils sont parfois mutualisés au sein de «fondations parapluies». 
 
 
 **Ressources**
+
    * [Veni, Vidi, Libri : le projet de l’association Veni Vedi Libri](vvlibri.org/fr) répondra aux principales questions rencontrées par des communs numériques.
 
 ### 4.4. Pourquoi choisir une licence libre pour diffuser le commun numérique ? 
@@ -231,9 +237,10 @@ Les licences libres ont enfin l’avantage particulièrement fort d’être stan
 
 
 **Ressources**
-   * [Mooc Comprendre l'Open Source](https://framatube.org/video-channels/e4985792-98ca-49be-a1aa-bceecd1c8051/videos)
-   * [Veni, Vidi, Libri : le projet de l’association Veni Vedi Libri](vvlibri.org/fr) répondra aux principales questions rencontrées par des communs numériques.
-   * [La « politique » Framabook et les licences libres (par C. Masutti et B. Jean)](https://framablog.org/2013/10/16/framabook-et-licences-libres/) : document détaillant l’articulation du régime des licences, en matière de gestion de la propriété intellectuelle, et des différents usages susceptibles d’être sanctionnés sur la base d’un autre fondement.
+
+*    [Mooc Comprendre l'Open Source](https://framatube.org/video-channels/e4985792-98ca-49be-a1aa-bceecd1c8051/videos)
+*    [Veni, Vidi, Libri : le projet de l’association Veni Vedi Libri](vvlibri.org/fr) répondra aux principales questions rencontrées par des communs numériques.
+*    [La « politique » Framabook et les licences libres (par C. Masutti et B. Jean)](https://framablog.org/2013/10/16/framabook-et-licences-libres/) : document détaillant l’articulation du régime des licences, en matière de gestion de la propriété intellectuelle, et des différents usages susceptibles d’être sanctionnés sur la base d’un autre fondement.
 
 ### 4.5. Faut-il associer un modèle économique au commun numérique ?
  
@@ -260,6 +267,7 @@ De tels financements doivent enfin être strictement limités aux besoins réels
 
 
 **Ressources**
+
 [Liste des besoins de financement et dispositifs associés](https://framagit.org/inno3/tutoriel-communs-numeriques/blob/master/referentiels/4_Panorama_FinancementsActeursModalites.ods) : référentiel coconstruit listant les besoins de financement d’un commun numérique et des dispositifs existants, par typologie de financeurs et de besoins.***
 
 ### 5.2. Comment gérer les financements externes soutenant la production du commun ?
@@ -269,6 +277,7 @@ Dès lors que ces flux financiers existent, soit au bénéfice du commun numéri
 D’un point de vue du commun numérique, il est opportun d’anticiper les différentes modalités de financements organisés ainsi que les différents besoins susceptibles d’être ainsi pourvus. Compte tenu des enjeux en termes de transparence et de gouvernance, et des valeurs associées aux communs numériques, de telles sources de financement pourront être clairement définies ainsi que les modalités d’affectation des sommes.
 
 **Ressources**
+
 Pour aller plus loin, vous pouvez consulter une synthèse des présentations liées au financement des communs [ici](https://vbachelet.frama.io/tutoriel-communs-numeriques/Pre-Atelier-04/)
 
 ### 5.3. Existe-t-il des dispositifs de mutualisation à destination des communs ?
