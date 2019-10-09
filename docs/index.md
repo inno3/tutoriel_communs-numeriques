@@ -1,5 +1,6 @@
 
 ![NEC](images/LogoNEC_siteweb.png) 
+*Find an English version of this Introduction [here](docs/inex_eng.md)*
 
 **Bienvenue sur le site du projet « Tutoriel aux communs numériques ». Il s'agit d'une initiative impulsée par la [mission Société Numérique](https://societenumerique.gouv.fr/) (de l'Agence du numérique) et la [MedNum](https://lamednum.coop/) et coordonnée par [Inno³](https://inno3.fr).**
 
@@ -7,7 +8,7 @@
 
 ## Un commun numérique ?
 
-Un commun désigne **une ressource produite et/ou entretenue collectivement par une communauté d’acteurs hétérogènes, et gouvernée par des règles qui lui assurent son caractère collectif et partagé.** 
+Un commun désigne **une ressource produite et/ou entretenue collectivement par une communauté d’acteurs hétérogènes, et gouvernée par des règles établies démocratiquement qui lui assurent son caractère collectif et partagé.** 
 
 Il est dit numérique lorsque la ressource est numérique : logiciel, base de données, contenu numérique (texte, image, vidéo et/ou son), etc. Il est ainsi possible de parler de communs numériques en présence de bases de données Open Data coproduites et gouvernées collectivement, de Logiciels Libres/Open Source ou de contenus ouverts répondant aux mêmes règles.
 
