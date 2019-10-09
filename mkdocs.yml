@@ -1,2 +1,20 @@
 site_name: Tutoriel « Communs numériques »
 site_url: http://inno3.frama.io/tutoriel-communs-numeriques/
+
+theme:
+  name: null
+  custom_dir: 'cinder'
+
+nav:
+  - Home: index.md
+  - Tutoriel: 02-Tutoriel.md
+  - Ressources: 03-Ressources.md
+  - Exemples: 04-Exemples.md
+  - Contribuer: 05-Contribuer.md
+
+docs:
+  - Pre-Atelier-01: Pre-Atelier-01.md
+  - Pre-Atelier-02: Pre-Atelier-02.md
+  - Pre-Atelier-04: Pre-Atelier-04.md
+
+
