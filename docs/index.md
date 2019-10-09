@@ -1,6 +1,7 @@
 
 ![NEC](images/LogoNEC_siteweb.png) 
-*Find an English version of this Introduction [here](docs/inex_eng.md)*
+
+*Find an English version of this Introduction [here](docs/index_eng.md)*
 
 **Bienvenue sur le site du projet « Tutoriel aux communs numériques ». Il s'agit d'une initiative impulsée par la [mission Société Numérique](https://societenumerique.gouv.fr/) (de l'Agence du numérique) et la [MedNum](https://lamednum.coop/) et coordonnée par [Inno³](https://inno3.fr).**
 
