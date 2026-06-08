@@ -1,0 +1,22 @@
+# Porté depuis .gitlab-ci.yml (migration GitLab -> Forgejo, 2026-06-08).
+# NB : nécessite (1) un act_runner enregistré avec le label 'ubuntu-latest',
+#      (2) une solution de publication (GitLab Pages n'a pas d'équivalent natif Forgejo) :
+#      le build produit le dossier 'site/' en artefact, à servir/déployer ensuite.
+
+name: pages
+on:
+  push:
+    branches: ["master"]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container:
+      image: python:3.12-alpine
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install mkdocs
+      - run: mkdocs build
+      - uses: actions/upload-artifact@v3
+        with:
+          name: site
+          path: site
